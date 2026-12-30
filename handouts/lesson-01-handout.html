@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesson 01 Handout · IELTS Writing Foundation (Nguyễn Thế Vinh)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #2F3E7A;
+      --accent: #B15A2B;
+      --cream: #F7EFE6;
+      --ice: #EDF4FF;
+      --ink: #222222;
+      --muted: #546E7A;
+      --border: #D9DFE8;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #F4F6FA;
+      color: var(--ink);
+      font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .topbar-links {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .btn {
+      appearance: none;
+      display: inline-block;
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      color: var(--navy);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 7px;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .btn.primary {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #FFFFFF;
+    }
+
+    .btn.primary:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .btn.primary:hover { color: #FFFFFF; }
+
+    .sheet {
+      max-width: 820px;
+      margin: 24px auto 48px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 36px 42px 44px;
+      box-shadow: 0 8px 30px rgba(47, 62, 122, 0.06);
+    }
+
+    .doc-header {
+      border-left: 6px solid var(--accent);
+      padding: 2px 0 4px 18px;
+      margin-bottom: 24px;
+    }
+
+    .kicker {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--accent);
+    }
+
+    h1 {
+      margin: 4px 0 4px;
+      font-size: 25px;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+
+    .doc-meta {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    h2 {
+      font-size: 17px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--navy);
+      border-bottom: 2px solid var(--cream);
+      padding-bottom: 5px;
+      margin: 26px 0 12px;
+    }
+
+    h3 {
+      font-size: 15px;
+      color: var(--accent);
+      margin: 14px 0 6px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0 14px;
+      font-size: 14px;
+    }
+
+    th {
+      background: var(--cream);
+      color: var(--navy);
+      text-align: left;
+      padding: 8px 10px;
+      border: 1px solid #E3D6C8;
+      font-weight: 700;
+    }
+
+    td {
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    .word-bank {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      background: var(--ice);
+      border: 1px dashed var(--navy);
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin: 8px 0 12px;
+    }
+
+    .word-bank span {
+      background: #FFFFFF;
+      border: 1px solid #C6D3EA;
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 13.5px;
+      padding: 3px 10px;
+      border-radius: 6px;
+    }
+
+    .blank {
+      display: inline-block;
+      min-width: 110px;
+      border-bottom: 1.5px solid var(--navy);
+      margin: 0 3px;
+    }
+
+    .write-box {
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin: 8px 0 12px;
+      background: #FCFDFE;
+    }
+
+    .write-line {
+      height: 26px;
+      border-bottom: 1px dashed #CBD4E1;
+      margin-top: 4px;
+    }
+
+    .figure-wrap {
+      background: #F7F9FC;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin: 10px 0 14px;
+    }
+
+    .figure-wrap svg {
+      display: block;
+      width: 100%;
+      max-width: 520px;
+      margin: 0 auto;
+      height: auto;
+    }
+
+    .callout {
+      background: var(--cream);
+      border-left: 5px solid var(--accent);
+      border-radius: 8px;
+      padding: 11px 14px;
+      margin: 12px 0;
+      font-size: 14px;
+    }
+
+    .page-break {
+      margin-top: 26px;
+    }
+
+    .doc-footer {
+      margin-top: 30px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+    }
+
+    @media print {
+      body { background: #FFFFFF; font-size: 13px; }
+      .topbar { display: none !important; }
+      .sheet {
+        max-width: none;
+        margin: 0;
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+        padding: 12mm 14mm;
+      }
+      .page-break { page-break-before: always; }
+      h2 { page-break-after: avoid; }
+      .write-box, .figure-wrap, table { page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-links">
+      <a class="btn" href="../index.html">← Trang khóa học</a>
+      <a class="btn" href="../lesson-01-foundation-task1-task2.html">Mở Slide 2D Buổi 1</a>
+    </div>
+    <button type="button" class="btn primary" onclick="window.print()">In / Lưu PDF cho iPad CollaNote</button>
+  </div>
+
+  <main class="sheet">
+    <header class="doc-header">
+      <div class="kicker">Student Handout · IELTS Writing Foundation (4.5 → 6.5)</div>
+      <h1>Lesson 01: Trend vs. Comparison &amp; Kiến trúc đoạn văn Task 2</h1>
+      <div class="doc-meta">Biên soạn bởi <strong>Nguyễn Thế Vinh (Cáo)</strong> · Chế độ 1-1 Flipped Classroom</div>
+    </header>
+
+    <!-- PART I -->
+    <h2>I. Tổng quan IELTS Writing</h2>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 18%;">Hạng mục</th>
+          <th style="width: 41%;">Writing Task 1 (1/3 điểm)</th>
+          <th style="width: 41%;">Writing Task 2 (2/3 điểm)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Cấu trúc</strong></td>
+          <td>
+            - Thời gian gợi ý: <span class="blank"></span> phút<br>
+            - Số từ tối thiểu: <span class="blank"></span> từ
+          </td>
+          <td>
+            - Thời gian gợi ý: <span class="blank"></span> phút<br>
+            - Số từ tối thiểu: <span class="blank"></span> từ
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Các dạng bài</strong></td>
+          <td>
+            1. Nhóm Trend (≥ 2 mốc năm): <span class="blank"></span><br>
+            2. Nhóm Comparison (1 mốc): <span class="blank"></span><br>
+            3. Phi số liệu &amp; Kết hợp: Map, Process, Mixed
+          </td>
+          <td>
+            1. <span class="blank"></span><br>
+            2. <span class="blank"></span><br>
+            3. <span class="blank"></span><br>
+            4. <span class="blank"></span><br>
+            5. Two-part question
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- PART II -->
+    <h2>II. Task 1 — Ngôn ngữ Xu hướng (Trend Language)</h2>
+    <h3>Bài tập 1: Quan sát biểu đồ và điền 4 từ thích hợp vào chỗ trống</h3>
+    <div class="word-bank">
+      <span>rise</span><span>plastics</span><span>decreased</span><span>ninefold</span>
+    </div>
+
+    <div class="figure-wrap">
+      <svg viewBox="0 0 430 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Biểu đồ đường tỷ lệ tái chế 2000 đến 2024">
+        <g stroke="#E1E6EE" stroke-width="1">
+          <line x1="48" y1="205" x2="404" y2="205"/><line x1="48" y1="161" x2="404" y2="161"/>
+          <line x1="48" y1="117" x2="404" y2="117"/><line x1="48" y1="73"  x2="404" y2="73"/>
+          <line x1="48" y1="29"  x2="404" y2="29"/>
+        </g>
+        <line x1="48" y1="15" x2="48" y2="205" stroke="#546E7A" stroke-width="1.4"/>
+        <line x1="48" y1="205" x2="404" y2="205" stroke="#546E7A" stroke-width="1.4"/>
+        <g font-family="Source Sans 3, sans-serif" font-size="11" fill="#546E7A" text-anchor="end">
+          <text x="41" y="209">0%</text><text x="41" y="165">20%</text><text x="41" y="121">40%</text>
+          <text x="41" y="77">60%</text><text x="41" y="33">80%</text>
+        </g>
+        <g font-family="Source Sans 3, sans-serif" font-size="11" fill="#546E7A" text-anchor="middle">
+          <text x="68" y="222">2000</text><text x="148" y="222">2006</text><text x="228" y="222">2012</text>
+          <text x="308" y="222">2018</text><text x="388" y="222">2024</text>
+        </g>
+        <polyline fill="none" stroke="#2F3E7A" stroke-width="2.5" points="68,62 148,51 228,29 308,40 388,51"/>
+        <polyline fill="none" stroke="#B15A2B" stroke-width="2.5" points="68,95 148,117 228,95 308,84 388,73"/>
+        <polyline fill="none" stroke="#2E7D32" stroke-width="2.5" points="68,194 148,183 228,161 308,139 388,106"/>
+        <polyline fill="none" stroke="#788894" stroke-width="2.2" stroke-dasharray="5,3" points="68,198 148,196 228,194 308,190 388,185"/>
+        <g font-family="Source Sans 3, sans-serif" font-size="11" fill="#222">
+          <line x1="28" y1="246" x2="44" y2="246" stroke="#2F3E7A" stroke-width="3"/><text x="49" y="250">Paper &amp; cardboard</text>
+          <line x1="158" y1="246" x2="174" y2="246" stroke="#B15A2B" stroke-width="3"/><text x="179" y="250">Glass</text>
+          <line x1="224" y1="246" x2="240" y2="246" stroke="#2E7D32" stroke-width="3"/><text x="245" y="250">Aluminium cans</text>
+          <line x1="340" y1="246" x2="356" y2="246" stroke="#788894" stroke-width="2.4" stroke-dasharray="4,2"/><text x="361" y="250">Plastics</text>
+        </g>
+      </svg>
+    </div>
+
+    <p>
+      The line graph compares the recycling rates of four materials from 2000 to 2024. Overall, all materials saw a clear <span class="blank"></span> over the period, except for paper and cardboard after 2012. While paper was the most recycled material, the opposite was true for <span class="blank"></span>.
+    </p>
+    <p>
+      In detail, the year 2012 recorded a sharp rise in paper recycling, from 65% to 80%, before the figure gradually <span class="blank"></span> to 70% in 2024. Glass hit a low of 40% in 2006, then steadily rose by 20 percentage points to 60%. Meanwhile, there was a dramatic increase in aluminium cans, which started at just 5% in 2000 and grew <span class="blank"></span> to 45% in 2024. By contrast, plastics remained the lowest at 9% — one-fifth of aluminium’s rate.
+    </p>
+
+    <h3>Ghi chú 2 khung câu tả xu hướng</h3>
+    <div class="write-box">
+      <strong>a) Khung Động từ + Trạng từ (ưu tiên làm xương sống):</strong> <code>S + V + adv</code> / <code>S + adv + V</code><br>
+      4 giới từ vàng: <strong>from:</strong> <span class="blank"></span> · <strong>to:</strong> <span class="blank"></span> · <strong>by:</strong> <span class="blank"></span> · <strong>at:</strong> <span class="blank"></span>
+    </div>
+    <div class="write-box">
+      <strong>b) Khung Danh từ + Tính từ (dùng xen kẽ để tránh lặp):</strong>
+      <div class="write-line"></div>
+      <div class="write-line"></div>
+      <div class="write-line"></div>
+    </div>
+
+    <h3>Bài tập 2: Viết 3 câu tả xu hướng từ Bảng 1 (Doanh thu công ty công nghệ, triệu USD)</h3>
+    <table>
+      <thead>
+        <tr><th>Year</th><th>Software</th><th>Cloud</th><th>Hardware</th><th>Consulting</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>2020</strong></td><td>400</td><td>180</td><td>320</td><td>120</td></tr>
+        <tr><td><strong>2021</strong></td><td>560</td><td>240</td><td>310</td><td>150</td></tr>
+        <tr><td><strong>2022</strong></td><td>720</td><td>480</td><td>295</td><td>145</td></tr>
+        <tr><td><strong>2023</strong></td><td>700</td><td>600</td><td>250</td><td>180</td></tr>
+      </tbody>
+    </table>
+    <div class="write-box">
+      1. Software (2020 → 2022, dùng Khung Động từ): <div class="write-line"></div>
+      2. Consulting (2021 → 2022, dùng <em>There was...</em>): <div class="write-line"></div>
+      3. Cloud (2020 → 2023, dùng <em>The 2020–2023 period...</em>): <div class="write-line"></div>
+    </div>
+
+    <!-- PART III -->
+    <div class="page-break"></div>
+    <h2>III. Task 1 — Ngôn ngữ So sánh (Comparison Language)</h2>
+    <h3>Bài tập 3: Điền từ phù hợp theo biểu đồ chi tiêu năm 2023 (£ thousands)</h3>
+    <div class="word-bank">
+      <span>higher (×2)</span><span>same</span><span>second</span><span>favoured</span><span>double</span><span>ranked</span>
+    </div>
+
+    <div class="figure-wrap">
+      <svg viewBox="0 0 430 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Biểu đồ cột so sánh chi tiêu năm 2023">
+        <g stroke="#E1E6EE" stroke-width="1">
+          <line x1="48" y1="200" x2="412" y2="200"/><line x1="48" y1="160" x2="412" y2="160"/>
+          <line x1="48" y1="120" x2="412" y2="120"/><line x1="48" y1="80"  x2="412" y2="80"/>
+          <line x1="48" y1="40"  x2="412" y2="40"/>
+        </g>
+        <line x1="48" y1="15" x2="48" y2="200" stroke="#546E7A" stroke-width="1.4"/>
+        <line x1="48" y1="200" x2="412" y2="200" stroke="#546E7A" stroke-width="1.4"/>
+        <g font-family="Source Sans 3, sans-serif" font-size="10.5" fill="#546E7A" text-anchor="end">
+          <text x="41" y="204">0</text><text x="41" y="164">100</text><text x="41" y="124">200</text>
+          <text x="41" y="84">300</text><text x="41" y="44">400</text>
+        </g>
+        <rect x="64"  y="40"  width="24" height="160" rx="3" fill="#2F3E7A"/><rect x="91"  y="20"  width="24" height="180" rx="3" fill="#B15A2B"/>
+        <rect x="136" y="56"  width="24" height="144" rx="3" fill="#2F3E7A"/><rect x="163" y="60"  width="24" height="140" rx="3" fill="#B15A2B"/>
+        <rect x="208" y="80"  width="24" height="120" rx="3" fill="#2F3E7A"/><rect x="235" y="40"  width="24" height="160" rx="3" fill="#B15A2B"/>
+        <rect x="280" y="128" width="24" height="72"  rx="3" fill="#2F3E7A"/><rect x="307" y="144" width="24" height="56"  rx="3" fill="#B15A2B"/>
+        <rect x="352" y="140" width="24" height="60"  rx="3" fill="#2F3E7A"/><rect x="379" y="80"  width="24" height="120" rx="3" fill="#B15A2B"/>
+        <g font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" text-anchor="middle">
+          <text x="76" y="35" fill="#2F3E7A">400</text><text x="103" y="15" fill="#B15A2B">450</text>
+          <text x="148" y="51" fill="#2F3E7A">360</text><text x="175" y="55" fill="#B15A2B">350</text>
+          <text x="220" y="75" fill="#2F3E7A">300</text><text x="247" y="35" fill="#B15A2B">400</text>
+          <text x="292" y="123" fill="#2F3E7A">180</text><text x="319" y="139" fill="#B15A2B">140</text>
+          <text x="364" y="135" fill="#2F3E7A">150</text><text x="391" y="75" fill="#B15A2B">300</text>
+        </g>
+        <g font-family="Source Sans 3, sans-serif" font-size="11" fill="#222" text-anchor="middle">
+          <text x="89" y="218">Cars</text><text x="161" y="218">Laptops</text><text x="233" y="218">Books</text><text x="305" y="218">Perfume</text><text x="377" y="218">Cameras</text>
+        </g>
+        <g font-family="Source Sans 3, sans-serif" font-size="11" fill="#222">
+          <rect x="130" y="232" width="11" height="11" rx="2" fill="#2F3E7A"/><text x="146" y="242">Country A</text>
+          <rect x="238" y="232" width="11" height="11" rx="2" fill="#B15A2B"/><text x="254" y="242">Country B</text>
+        </g>
+      </svg>
+    </div>
+
+    <ol style="padding-left: 20px;">
+      <li>Spending on cars in Country B was £50,000 <span class="blank"></span> than that in Country A.</li>
+      <li>Expenditure on laptops in both countries was almost the <span class="blank"></span>, at roughly £350k–360k.</li>
+      <li>Books were the <span class="blank"></span> largest spending category in Country B (£400k).</li>
+      <li>Perfume was not really <span class="blank"></span> in either country, as both spent under £200k.</li>
+      <li>Spending on cameras in Country B was significantly <span class="blank"></span> than in Country A.</li>
+      <li>Country B’s spending on cameras was exactly <span class="blank"></span> that of Country A, with a gap of £150,000.</li>
+      <li>While cars topped the chart in Country A, cameras <span class="blank"></span> last at £150k.</li>
+    </ol>
+
+    <h3>Bài tập 4: Viết 4 câu so sánh tỷ lệ giảng viên Nam/Nữ theo khoa (2024)</h3>
+    <p style="font-size: 13.5px; color: var(--muted); margin-top: 0;">
+      Số liệu (Nam / Nữ): <strong>Engineering</strong> 85%/15% · <strong>Science</strong> 65%/35% · <strong>Medicine</strong> 50%/50% · <strong>Arts</strong> 45%/55% · <strong>History</strong> 30%/70%.
+    </p>
+    <div class="write-box">
+      1. History (dùng <em>higher than</em>): <div class="write-line"></div>
+      2. Science (dùng <em>nearly double</em>): <div class="write-line"></div>
+      3. Medicine (dùng <em>equal / the same</em>): <div class="write-line"></div>
+      4. Engineering — Female (dùng <em>ranked last</em>): <div class="write-line"></div>
+    </div>
+
+    <!-- PART IV -->
+    <div class="page-break"></div>
+    <h2>IV. Task 2 — Cấu trúc đoạn văn (Listing Format nâng cấp)</h2>
+    <h3>Bài tập 5: Nối đúng vai trò của từng câu trong đoạn mẫu</h3>
+    <div class="word-bank">
+      <span>Topic Sentence</span><span>Supporting Idea 1</span><span>Development 1</span><span>Supporting Idea 2</span><span>Development 2</span>
+    </div>
+    <table>
+      <thead>
+        <tr><th style="width: 72%;">Câu trong đoạn Body</th><th style="width: 28%;">Vai trò</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Job satisfaction should be considered a key priority when choosing a career.</td><td></td></tr>
+        <tr><td>Firstly, doing work you enjoy directly supports your daily mental well-being.</td><td></td></tr>
+        <tr><td>When people work in a role that fits their strengths, they feel less daily stress and stay more motivated at work.</td><td></td></tr>
+        <tr><td>Secondly, a fulfilling job encourages long-term skill growth.</td><td></td></tr>
+        <tr><td>Because satisfied employees care about what they do, they actively learn new skills, which often leads to better career prospects.</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <h3>8 cụm từ sống chủ đề Giao thông (Transport)</h3>
+    <table>
+      <thead>
+        <tr><th style="width: 30%;">Cụm từ</th><th style="width: 26%;">Nghĩa tiếng Việt</th><th style="width: 44%;">Ghi chú / Ví dụ của em</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>public transport / private vehicles</strong></td><td>phương tiện công cộng / xe cá nhân</td><td></td></tr>
+        <tr><td><strong>traffic congestion</strong></td><td>tắc nghẽn giao thông</td><td></td></tr>
+        <tr><td><strong>rush hour / peak hours</strong></td><td>giờ cao điểm</td><td></td></tr>
+        <tr><td><strong>daily commute / commute to...</strong></td><td>việc đi lại hằng ngày</td><td></td></tr>
+        <tr><td><strong>exhaust fumes</strong></td><td>khí thải xe cộ (n)</td><td></td></tr>
+        <tr><td><strong>eco-friendly</strong></td><td>thân thiện môi trường</td><td></td></tr>
+        <tr><td><strong>affordable ↔ costly</strong></td><td>giá phải chăng ↔ tốn kém</td><td></td></tr>
+        <tr><td><strong>road maintenance / parking fees</strong></td><td>bảo trì đường sá / phí gửi xe</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <h3>Bài tập 6: Lập dàn ý &amp; Viết đoạn Body (Listing Format)</h3>
+    <div class="callout">
+      <strong>Đề bài:</strong> <em>Some people prefer travelling by private vehicles, while others think public transport is better. Discuss both views and give your opinion.</em>
+    </div>
+
+    <table>
+      <thead>
+        <tr><th style="width: 20%;">Phe em chọn:</th><th style="width: 40%;">Idea 1</th><th style="width: 40%;">Idea 2</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Luận điểm</strong></td>
+          <td style="height: 44px;"></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td><strong>Development<br>(Tại sao / Hệ quả?)</strong></td>
+          <td style="height: 68px;"></td>
+          <td></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="write-box">
+      <strong>Đoạn văn của em (5–6 câu, ~90–115 chữ — hoặc gõ trực tiếp trên Google Docs):</strong>
+      <div class="write-line"></div>
+      <div class="write-line"></div>
+      <div class="write-line"></div>
+      <div class="write-line"></div>
+      <div class="write-line"></div>
+      <div class="write-line"></div>
+    </div>
+
+    <footer class="doc-footer">
+      <span>IELTS Writing &amp; Speaking (4.5 → 6.5) · Lesson 01 Handout</span>
+      <span>Nguyễn Thế Vinh · Simple Is the New Complex</span>
+    </footer>
+  </main>
+</body>
+</html>
