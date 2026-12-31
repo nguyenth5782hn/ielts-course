@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>IELTS Writing · Vinh</title>
+  <title>IELTS Writing &amp; Speaking · Vinh</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -88,7 +88,7 @@
       color: var(--muted);
       border-bottom: 1.5px solid var(--cream);
       padding-bottom: 6px;
-      margin: 0 0 16px;
+      margin: 28px 0 14px;
     }
 
     .lecture-list {
@@ -108,6 +108,10 @@
       justify-content: space-between;
       gap: 16px;
       transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .lecture-card.is-speaking {
+      border-left-color: var(--accent);
     }
 
     .lecture-card:hover {
@@ -188,7 +192,7 @@
 <body>
   <div class="container">
     <header class="hero">
-      <h1>IELTS Writing</h1>
+      <h1>IELTS Writing &amp; Speaking</h1>
       <p class="author">Vinh</p>
     </header>
 
@@ -197,12 +201,11 @@
       Nhấn <kbd>←</kbd> <kbd>→</kbd> để chuyển phần, <kbd>↑</kbd> <kbd>↓</kbd> hoặc <kbd>Space</kbd> để đi tiếp từng slide, <kbd>O</kbd> để xem toàn bộ slide. Mở <strong>Handout</strong> để làm bài tập hoặc lưu PDF.
     </section>
 
-    <h2>Bài giảng</h2>
-
+    <h2>IELTS Writing</h2>
     <div class="lecture-list">
       <article class="lecture-card">
         <div class="lecture-info">
-          <h3>Lec 01 — Overview về IELTS Writing</h3>
+          <h3>Lec 01 — Writing: Overview về IELTS Writing</h3>
           <p>4 tiêu chí · Nền tảng câu · Task 1 (Intro, Overview, Trend &amp; Comparison) · Task 2 (Phân tích đề &amp; Cấu trúc đoạn)</p>
         </div>
         <div class="card-actions">
@@ -212,7 +215,21 @@
       </article>
     </div>
 
-    <footer>IELTS Writing · Vinh</footer>
+    <h2>IELTS Speaking</h2>
+    <div class="lecture-list">
+      <article class="lecture-card is-speaking">
+        <div class="lecture-info">
+          <h3>Lec 01 — Speaking: Overview, Phát âm cốt lõi &amp; Phản xạ Part 1</h3>
+          <p>Cấu trúc 3 Part &amp; 4 tiêu chí · Ending sounds, -s/-ed &amp; Trọng âm · Discourse Markers · Khung A → R → S &amp; Be Descriptive</p>
+        </div>
+        <div class="card-actions">
+          <a class="btn-primary" href="lec-01-speaking.html">Mở slide →</a>
+          <a class="btn-secondary" href="handouts/lec-01-speaking-handout.html" target="_blank">Handout</a>
+        </div>
+      </article>
+    </div>
+
+    <footer>IELTS Writing &amp; Speaking · Vinh</footer>
   </div>
 </body>
 </html>
